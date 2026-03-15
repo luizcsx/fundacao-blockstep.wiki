@@ -22,7 +22,3 @@ Se você tiver dúvidas ou quiser ver o que estamos produzindo de novo:
 
 ## 4. Observação
 Se encontrar algo que não entende, pesquise no nosso [[Glossário]] ou peça ajuda.
-
----
-
-[[Início]] | [[Metodologia]] | [[Manual Técnico]]
