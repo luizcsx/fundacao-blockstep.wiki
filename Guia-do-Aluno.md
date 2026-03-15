@@ -24,7 +24,7 @@ Se você tiver dúvidas ou quiser ver o que estamos produzindo de novo:
 
 ## 4. Dicas de Ouro
 * **Foco:** Nossa interface foi feita para evitar distrações. Use esse tempo para se concentrar no seu aprendizado.
-* **Curiosidade:** Na Fundação, a curiosidade é o seu maior motor. Se encontrar algo que não entende, pesquise no nosso [Glossário] ou peça ajuda.
+* **Curiosidade:** Na Fundação, a curiosidade é o seu maior motor. Se encontrar algo que não entende, pesquise no nosso [[Glossário]] ou peça ajuda.
 
 ---
 > *"Aprender é o superpoder que ninguém pode tirar de você."*
