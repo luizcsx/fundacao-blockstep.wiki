@@ -13,7 +13,7 @@ O nome da fundação vem da ideia de **Blocos de Ação (Block)** e **Passos de 
 Nossa metodologia se sustenta em três pilares principais:
 
 ### A. Aprendizado por Descoberta
-Em vez de apenas ler a teoria, o aluno é incentivado a testar as ferramentas (como o **Bitdot**) e ver o resultado acontecer na hora. Errar faz parte do processo de ajuste da lógica.
+Em vez de apenas ler a teoria, o aluno é incentivado a testar as ferramentas e ver o resultado acontecer na hora. Errar faz parte do processo de ajuste da lógica.
 
 ### B. Estética Funcional
 Acreditamos que um ambiente limpo (Design Glassmorphism) ajuda na concentração. Uma interface organizada reflete uma mente organizada. Usamos a tipografia *Inter* para garantir que a leitura não seja um obstáculo.
