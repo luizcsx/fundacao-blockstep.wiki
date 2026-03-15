@@ -27,7 +27,7 @@ Para informações detalhadas sobre o funcionamento da plataforma, consulte os a
 
 * **[[Guia do Aluno]]**: Manual de utilização das ferramentas e navegação.
 * **[[Manual Técnico]]**: Especificações de código, CSS e padrões de design.
-* **[[Metodologia]**: Como aplicamos a lógica para o Ensino Fundamental.
+* **[[Metodologia]]**: Como aplicamos a lógica para o Ensino Fundamental.
 * **[[Glossário]]**: Definições de termos usados na Fundação.
 
 ---
