@@ -11,3 +11,6 @@
 **Para Desenvolvedores**
 * [[Manual Técnico]]
 * [[Padrão de Qualidade]]
+
+**Para Responsáveis**
+* [[Informações para Pais e Responsáveis]]
