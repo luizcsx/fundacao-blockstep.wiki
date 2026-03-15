@@ -1,6 +1,8 @@
 **Navegação Principal**
 * [[Início]]
 * [[História]]
+* [[Manual Técnico]]
+* [[Glossário]]
 
 **Para Estudantes**
 * [[Guia do Aluno]]
